@@ -1,3 +1,106 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-banner",
+      "description": "Clean and modern workspace with various gadgets.",
+      "imageUrl": "https://images.unsplash.com/photo-1614144492030-5e89a0dcc4d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3b3Jrc3BhY2UlMjBnYWRnZXRzfGVufDB8fHx8MTc3MTg5ODcyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "workspace gadgets"
+    },
+    {
+      "id": "product-1",
+      "description": "Sleek wireless headphones.",
+      "imageUrl": "https://images.unsplash.com/photo-1484704849700-f032a568e944?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxoZWFkcGhvbmVzfGVufDB8fHx8MTc3MTg5MjkzNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "headphones"
+    },
+    {
+      "id": "product-2",
+      "description": "Modern smartwatch with a black band.",
+      "imageUrl": "https://images.unsplash.com/photo-1725137801173-1698d4cca0cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c21hcnR3YXRjaHxlbnwwfHx8fDE3NzE4OTg3Mjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartwatch"
+    },
+    {
+      "id": "product-3",
+      "description": "Compact and powerful drone.",
+      "imageUrl": "https://images.unsplash.com/photo-1506947411487-a56738267384?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkcm9uZXxlbnwwfHx8fDE3NzE4OTg3Mjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "drone"
+    },
+    {
+      "id": "product-4",
+      "description": "Portable bluetooth speaker.",
+      "imageUrl": "https://images.unsplash.com/photo-1507878566509-a0dbe19677a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxibHVldG9vdGglMjBzcGVha2VyfGVufDB8fHx8MTc3MTg5ODcyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bluetooth speaker"
+    },
+    {
+      "id": "product-5",
+      "description": "Ergonomic gaming mouse.",
+      "imageUrl": "https://images.unsplash.com/photo-1629429408708-3a59f51979c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Z2FtaW5nJTIwbW91c2V8ZW58MHx8fHwxNzcxODU2MzkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gaming mouse"
+    },
+    {
+      "id": "product-6",
+      "description": "Mechanical keyboard with RGB lighting.",
+      "imageUrl": "https://images.unsplash.com/photo-1595044426077-d36d9236d54a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxrZXlib2FyZHxlbnwwfHx8fDE3NzE4NzYzMDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "keyboard"
+    },
+    {
+      "id": "product-7",
+      "description": "High-resolution webcam.",
+      "imageUrl": "https://images.unsplash.com/photo-1715869618915-a7bf6608d4c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3ZWJjYW18ZW58MHx8fHwxNzcxODk2NDYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "webcam"
+    },
+    {
+      "id": "product-8",
+      "description": "Virtual reality headset.",
+      "imageUrl": "https://images.unsplash.com/photo-1576633587382-13ddf37b1fc1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx2ciUyMGhlYWRzZXR8ZW58MHx8fHwxNzcxODY0NjI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vr headset"
+    },
+    {
+      "id": "category-tech",
+      "description": "Various tech gadgets on a desk.",
+      "imageUrl": "https://images.unsplash.com/photo-1678852524356-08188528aed9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZWNoJTIwZ2FkZ2V0c3xlbnwwfHx8fDE3NzE4ODc4NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech gadgets"
+    },
+    {
+      "id": "category-moda",
+      "description": "Stylish clothing and accessories.",
+      "imageUrl": "https://images.unsplash.com/photo-1644504392894-93f191004527?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmYXNoaW9uJTIwYXBwYXJlbHxlbnwwfHx8fDE3NzE4NDYzMTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fashion apparel"
+    },
+    {
+      "id": "category-casa",
+      "description": "Modern home interior with smart devices.",
+      "imageUrl": "https://images.unsplash.com/photo-1514803400321-3ca29fc47334?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzbWFydCUyMGhvbWV8ZW58MHx8fHwxNzcxNzk1ODgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smart home"
+    },
+    {
+      "id": "category-saude",
+      "description": "Fitness tracker and health products.",
+      "imageUrl": "https://images.unsplash.com/photo-1615182787151-5e4fff76daae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxoZWFsdGglMjBmaXRuZXNzfGVufDB8fHx8MTc3MTg5MTY4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "health fitness"
+    },
+    {
+      "id": "video-thumb-1",
+      "description": "Thumbnail for a video about top 5 gadgets.",
+      "imageUrl": "https://images.unsplash.com/photo-1584091377118-79bcb017e125?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dGVjaCUyMHJldmlld3xlbnwwfHx8fDE3NzE4OTg3Mjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech review"
+    },
+    {
+      "id": "video-thumb-2",
+      "description": "Thumbnail for a video unboxing a new smartphone.",
+      "imageUrl": "https://images.unsplash.com/photo-1590911798948-81a233b663d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx1bmJveGluZyUyMHBob25lfGVufDB8fHx8MTc3MTg5ODcyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "unboxing phone"
+    },
+    {
+      "id": "video-thumb-3",
+      "description": "Thumbnail for a video comparing different smartwatches.",
+      "imageUrl": "https://images.unsplash.com/photo-1722153297252-8fb1645f5bfb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzbWFydHdhdGNoJTIwY29tcGFyaXNvbnxlbnwwfHx8fDE3NzE4OTg3Mjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartwatch comparison"
+    },
+    {
+      "id": "video-thumb-4",
+      "description": "Thumbnail for a video about smart home automation.",
+      "imageUrl": "https://images.unsplash.com/photo-1512914890251-2f96a9b0bbe2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxob21lJTIwYXV0b21hdGlvbnxlbnwwfHx8fDE3NzE4OTg3Mjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "home automation"
+    }
+  ]
 }
