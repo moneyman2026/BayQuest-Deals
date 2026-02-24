@@ -26,10 +26,3 @@ export interface Video {
   imageHint: string;
   videoUrl: string;
 }
-
-export interface Benefit {
-  id: string;
-  title: string;
-  description: string;
-  icon: React.ElementType;
-}

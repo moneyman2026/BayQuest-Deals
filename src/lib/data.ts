@@ -1,5 +1,4 @@
-import type { Product, Category, Video, Benefit } from './types';
-import { Tag, ShieldCheck, Truck, Youtube } from 'lucide-react';
+import type { Product, Category, Video } from './types';
 import { PlaceHolderImages } from './placeholder-images';
 
 const findImage = (id: string) => {
@@ -140,26 +139,5 @@ export const videos: Video[] = [
     thumbnailUrl: findImage('video-thumb-4').url,
     imageHint: findImage('video-thumb-4').hint,
     videoUrl: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
-  },
-];
-
-export const benefits: Benefit[] = [
-  {
-    id: '1',
-    title: 'Preços Competitivos',
-    description: 'Encontramos e atualizamos os melhores preços e promoções para você.',
-    icon: Tag,
-  },
-  {
-    id: '2',
-    title: 'Curadoria de Qualidade',
-    description: 'Nossa equipe seleciona apenas produtos bem avaliados e de alta qualidade.',
-    icon: ShieldCheck,
-  },
-  {
-    id: '3',
-    title: 'Atualizações Diárias',
-    description: 'Novos deals e ofertas são adicionados todos os dias para você não perder nada.',
-    icon: Truck,
   },
 ];

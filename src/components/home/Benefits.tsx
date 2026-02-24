@@ -1,6 +1,35 @@
-import { benefits } from "@/lib/data";
 import { FramerWrapper } from "../shared/FramerWrapper";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Tag, ShieldCheck, Truck } from "lucide-react";
+import type { ElementType } from "react";
+
+interface Benefit {
+  id: string;
+  title: string;
+  description: string;
+  icon: ElementType;
+}
+
+const benefits: Benefit[] = [
+  {
+    id: '1',
+    title: 'Preços Competitivos',
+    description: 'Encontramos e atualizamos os melhores preços e promoções para você.',
+    icon: Tag,
+  },
+  {
+    id: '2',
+    title: 'Curadoria de Qualidade',
+    description: 'Nossa equipe seleciona apenas produtos bem avaliados e de alta qualidade.',
+    icon: ShieldCheck,
+  },
+  {
+    id: '3',
+    title: 'Atualizações Diárias',
+    description: 'Novos deals e ofertas são adicionados todos os dias para você não perder nada.',
+    icon: Truck,
+  },
+];
 
 export function Benefits() {
   return (
